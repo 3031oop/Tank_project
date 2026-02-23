@@ -1,0 +1,12 @@
+# ROS 2 빌드 부산물
+build/
+install/
+log/
+
+# Qt Creator 설정 파일
+*.user
+*.autosave
+
+# 기타 임시 파일
+.vscode/
+__pycache__/
